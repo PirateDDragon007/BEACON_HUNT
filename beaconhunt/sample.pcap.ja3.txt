@@ -1,0 +1,2 @@
+# demo blocklist: JA3 of the synthetic 'malware' client
+b6c41745d6a7eb580729277fe6de8904

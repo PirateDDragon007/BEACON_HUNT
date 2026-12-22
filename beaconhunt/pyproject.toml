@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beaconhunt"
+version = "0.2.0"
+description = "CLI malware detector: static file scanning and C2 beacon analysis"
+requires-python = ">=3.9"
+dependencies = ["scapy>=2.5"]
+
+[project.scripts]
+beaconhunt = "beaconhunt.cli:main"
+
+[tool.setuptools]
+packages = ["beaconhunt"]

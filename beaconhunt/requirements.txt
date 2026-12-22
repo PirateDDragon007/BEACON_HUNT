@@ -1,0 +1,2 @@
+scapy>=2.5
+pytest>=7   # only needed to run the tests
